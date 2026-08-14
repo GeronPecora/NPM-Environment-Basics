@@ -1,4 +1,4 @@
-# 🚀 Estudo de Node.js: NPM, Scripts e Variáveis de Ambiente
+# NPM, Scripts e Variáveis de Ambiente
 
 Este é um projeto prático e simples desenvolvido para fixar conceitos fundamentais do ecossistema **Node.js**, focado no gerenciamento de pacotes, automação via scripts e boas práticas no tratamento de dados sensíveis.
 
